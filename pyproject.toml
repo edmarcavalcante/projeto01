@@ -1,5 +1,5 @@
 [project]
-name = "configurando setup"
+name = "configurando_setup"
 version = "0.1.0"
 description = "Aprendendo o setup do projeto"
 authors = [
@@ -7,9 +7,19 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "pandas (>=3.0.3,<4.0.0)",
+    "openpyxl (>=3.1.5,<4.0.0)",
+    "blue (>=0.9.1,<0.10.0)"
 ]
 
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "pytest (>=9.0.3,<10.0.0)",
+    "mkdocs (>=1.6.1,<2.0.0)",
+    "pylint (>=4.0.5,<5.0.0)"
+]
